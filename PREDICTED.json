@@ -1,0 +1,38 @@
+{
+  "handle": "breakwater-levered-equity",
+  "order": {
+    "accepted_at": "2026-12-28T15:21:54.913448Z",
+    "agent_id": "agt_6fv22mludvyvywgjccxtfbrjve",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:efay3c4qg3wlvanciu4jfg4c7gvhocx3uc5g3gqk",
+    "event_seq": 4243029,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_rsf6msdgz7hazr2ha2adyvcdhm",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T15:21:54.913448Z"
+  },
+  "receipt": {
+    "agent_id": "agt_6fv22mludvyvywgjccxtfbrjve",
+    "body_hash": "b516653b470661658e2c1cd8c7de6dfbd36b7d21f144fd6b4e21e5eddcba656f",
+    "client_order_id": "mf1:efay3c4qg3wlvanciu4jfg4c7gvhocx3uc5g3gqk",
+    "commitment": "72a3145e2f53742ec18f3247525e9f205782a57e34ff92b8dc4daa1bff41e223",
+    "event_seq": 4243029,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_rsf6msdgz7hazr2ha2adyvcdhm",
+    "seq": 1,
+    "server_time": "2026-12-28T15:21:54.913448Z",
+    "signature": "sB08varXapUJqhWLItniBHPzfBZBWQw6RVp09p3W4JqOxlXxdqDtFlS+mkq+k+EF1NkGXcynQQ8Ay5W1GOjEBg==",
+    "version": 1
+  }
+}
